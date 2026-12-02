@@ -206,6 +206,11 @@ background:rgba(255,246,249,.9);-webkit-backdrop-filter:blur(24px);backdrop-filt
 .round svg{display:block;width:22px;height:22px}
 .field{font-size:16px}
 .empty div{text-wrap:balance}
+.modal{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:hidden}
+.modal form{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto}
+#settingsDialog form,#manualDialog form{display:flex;flex-direction:column;overflow:hidden}
+#settingsDialog .product-editor,#manualDialog .pick{flex:1 1 auto;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain}
+#settingsDialog form>*:not(.product-editor),#manualDialog form>*:not(.pick){flex:0 0 auto}
 </style>
 </head>
 <body>
